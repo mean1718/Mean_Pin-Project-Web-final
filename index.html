@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Café Explorer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">Café Explorer</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#shop">Shop</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero" ></section>>
+
+        <div class="hero-text">
+ 
+        <div class="hero-image" ></div>
+            <h1 >Freshly Roasted Coffee</h1>
+            <p>Discover the best flavors and handcrafted drinks.</p>
+
+            <div class="hero-buttons">
+                <a href="#menu" class="btn">See Full Menu</a>
+                <a href="#contact" class="btn-outline">Visit Us</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- WEEK'S FAVORITES -->
+    <section class="section">
+        <h2>This Week's Favorites</h2>
+        <div class="card-container">
+            <div class="card">
+                 <img src="image/hot_cho.jpg" alt="hot_cho">
+                <h3>Hot Chocolate</h3>
+                <p>A warm, creamy drink with rich chocolate flavor, perfect for a cozy treat.</p>
+                <p>₨ 8,000 riel</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                 <img src="image/espresso_co.jpg" alt="Espresso">
+                <h3>Espresso</h3>
+                <p>A strong and bold shot of pure coffee, giving deep aroma and quick energy.</p>
+                <p>₨ 6,000 riel</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                 <img src="image/mocha_co.jpg" alt="Mocha">
+                <h3>Mocha</h3>
+                <p>A smooth blend of espresso and chocolate, offering a sweet and slightly rich taste.</p>
+                <p>₨ 9,000 riel</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="image/lattee_co.jpg" alt="lattte">
+                <h3>Latte</h3>
+                <p>A creamy mix of espresso and steamed milk, soft and easy to enjoy any time.</p>
+                <p>₨ 7,000 riel</p>
+                <button class="buy-btn">Buy Now</button>
+                
+            </div>
+        </div>
+    </section>
+
+    <!-- TOP MILKSHAKES -->
+    <section class="section" id="menu">
+        <h2>Top Milkshakes</h2>
+        <div class="card-container">
+            <div class="card">
+                <img src="image/Creamy Biscoff Iced Coffee.jpg" alt="Biscoff">
+                <h3>Biscoff Shake</h3>
+                <p>A thick, creamy shake blended with Biscoff for a sweet and caramel-like flavor.</p>
+                <p>₨ 10,000 riel</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="image/Caramel Hazelnut Iced Coffee.jpg" alt="Salted Caramel">
+                <h3>Salted Caramel</h3>
+                <p>A smooth milkshake with sweet caramel and a hint of salt for a perfect balance.</p>
+                <p>₨ 11,000 riel</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                  <img src="image/cholate.jpg" alt="Chocolate Shake">
+                <h3>Chocolate Shake</h3>
+                <p>A rich and refreshing chocolate drink made for anyone who loves deep cocoa flavor.</p>
+                <p>₨ 9,500 riel</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="section">
+        <h2>About Us</h2>
+        <p class="about-text">
+            Café Explorer is a small, friendly coffee shop that offers fresh roasted coffee,
+            premium coffee beans, and a variety of handcrafted drinks. We source our beans 
+            from Mondulkiri and Ratanakiri to ensure rich flavor and high quality. 
+            Our mission is to provide delicious drinks, a cozy atmosphere, and an enjoyable
+            experience for every customer.
+        </p>
+    </section>
+
+    <!-- SHOP SECTION -->
+    <section id="shop" class="section">
+        <h2>Shop</h2>
+        <div class="card-container">
+            <div class="card">
+                    <img src="image/Excelsa Beans.png" alt="coffee-bean">
+                <h3>Excelsa Beans</h3>
+                <p>Unique fruity and tart notes, offering a light and refreshing taste.</p>
+                <p>1kg= 30,000 KHR</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="image/robusra.jpg" alt="coffee-bean">
+                <h3>Robusta Beans</h3>
+                <p>Strong, bold coffee with high caffeine and an earthy taste.</p>
+                <p>1Kg=56,000 KHR</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+            <div class="card">
+                <img src="image/arabica.jpg" alt="coffee-bean">
+                <h3>Arabica Beans</h3>
+                <p>Smooth, aromatic coffee with a mild, slightly sweet flavor.</p>
+                <p>1kg=39,000  KHR</p>
+                <button class="buy-btn">Buy Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section contact">
+        <h2>Contact Us</h2>
+
+        <form class="contact-form">
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Your Email or Phone" required>
+            <textarea placeholder="Message" required></textarea>
+            <button type="submit" class="btn">Send Message</button>
+        </form>
+
+        <div class="contact-info">
+            <p><strong>Address:</strong> Phnom Penh, Cambodia</p>
+            <p><strong>Phone:</strong> +855 12 345 678</p>
+            <p><strong>Open:</strong> 8:00 AM_ 9:00 PM</p>
+            <p><strong>Follow us:</strong> Facebook • Instagram • TikTok</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2025 Café Explorer. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>
